@@ -1,0 +1,41 @@
+body {
+    font-family: Arial;
+    background: #e8eaff;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.chat-container {
+    background: white;
+    padding: 20px;
+    width: 350px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #aaa;
+}
+
+h2 {
+    text-align: center;
+    color: purple;
+}
+
+#chatbox {
+    height: 300px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+input {
+    width: 65%;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+button {
+    padding: 10px;
+    background: purple;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
